@@ -1,0 +1,1458 @@
+leiiiiiiiiiiii  JSSS
+
+
+
+znaci ae 
+
+
+prvo one npc operacije leiiiiiiiiiiii
+
+
+9+2
+
+10-3
+
+6*7
+
+10/2 = 5.0
+
+10//2 = 5
+
+
+10 % 3 = 1 (ostatak pri deljenju)
+
+2**4 = 16
+
+2 na cetvrti
+
+uglavnom je sve isto u python
+
+samo sto u JS i 6,7 i 6.7 pripada u type broj
+
+u python imamo int i float 
+a ovde je sve broj jedno
+
+
+NaN zapravo znaci Not a Number
+
+i mozemo da ga koristimo u operacijama ali uvek ce biti NaN resenje
+
+
+NaN * 3 = NaN
+
+NaN + 67 = NaN
+
+i da 
+
+u JS ako hocemo da proverimo tip podataka necega idemo ovako
+
+
+typeof(67)
+
+i ovde ce da ispise number
+
+typeof("fsf")
+
+ce da ispise string
+
+i ako ovo uradimo
+
+typeof(NaN)
+ispisace number
+
+
+
+znaci brate ovako se varijable prave be
+
+
+let ime = "nesto";
+let ime = "nesto"
+
+moze sa ; a i bez
+
+
+let c = 15
+let b = 16
+c + b
+
+npr moz gi i sabiramo
+
+i oduzimamo itd leiiiiiiiiiiiii zamisi
+
+
+b+=10
+
+znaci i ovo ko u py
+
+
+a moze i 
+
+b++
+b-- itd...
+to poveca za 1 i smanji za 1 u zavisnosti od znaka
+
+
+ee sad 
+
+znaci imamo 
+i++
+a imamo i 
+
+++i
+
+koja je razlika
+
+
+kad bi ovo uradili
+
+let i = 1;
+
+i++
+
+printalo bi 1
+a ne 2 
+
+tek posle kad bi isli
+console.log(i)
+printalo bi 2
+
+e sad
+
+let i = 10;
+
+++i
+
+odma bi pisalo 11
+
+
+znaci 
+
+i++ 
+pogleda varijablu pa je uveca
+
+a ++i odma bez razmisljanja je poveca
+
+
+
+eeee sad 
+
+moze i na drugi nacin da se prave varijable
+
+npr
+
+const a = 20;
+
+e sad ovo je konstanta(zbog const)
+
+i kad bi na primer isli
+
+a++
+
+izasla bi greska
+
+jer je konstanta ne moze da joj se menja vrednost
+
+
+eeee sad 
+
+ima jos jedan nacin za pravljenje varijable
+
+var nesto = 2;
+
+ovo je stariji nacin i vrlo je slican let 
+
+
+isto immamo i bool
+to je true false
+
+let pada_kisa = true;
+
+
+STRINGSS
+
+
+let username = "Stoshkeeeeeeeeee";
+
+
+
+npr 
+
+let zirafica = "Zirafa"
+
+i sad kad bi isli
+
+zirafica[0]
+
+printalo bi nulti index tog stringa
+bukv ko u python znaci ne znam koe ucim ovo al ae
+
+a kad bi isli 
+
+zirafica[6767] nema 6767 indexa tjst slova+1 i onda ne vraca nista
+tjst vraca undifined sto je jedan tip podataka sto ce me ovaj npr colt posle uci kao 
+napalio se nesto
+
+
+
+a takodje moze da se uradi ovo bate
+
+
+zirafica.lenght 
+
+i onda printa 7
+ima 8 slova al brojanje je od nule be
+
+
+
+1 + "5"
+
+kad bi ovo upisali 
+ispisalo bi "15"
+znaci pretvara 1 u string i spaja sa 5 
+
+
+npr imamo neki string
+
+let strii = "leii sto si opasan decko"
+
+let ljutit_string = strii.toUpperCase()
+
+console.log(ljutit_string)
+
+eee sad 
+
+znaci imamo striii 
+i uz ovu fnkciju toUpperCase svako slovo pretvaramo u veliko 
+
+znaci ispisalo bi
+
+LEII STO SI OPASAN DECKO
+
+let razmak = "              fsadfs dfsdgsdg"
+
+console.log(razlika.trim())
+
+ovo bi ispisalo fsadfs dfsdgsdg
+a ova prva varijabla je imala razmak na pocetku
+i ova varijabla to ukida i sa pocetka i sa kraja
+ali npr tokom reci ne
+kad bi bile 2 reci npr nebi ih spojio
+
+a moze i kombinacija 2 funkcije
+
+let rodj = "     Srecan rodjendan majmuneeee!!!!   ";
+console.log(rodj.trim().toUpperCase())
+
+
+let recenica = "hahahahhahahahahhahahah brao smejanje"
+
+console.log(recenica.indexOf("h"))
+i sad ispisace mi 0
+
+jer h je na prvom indexu
+
+
+e sad npr
+moz da napisemo 
+b kao parametar 
+i izacice 24
+
+a mozemo i brao da napisemo
+i opet ce 24
+
+
+a kad bi napisli 
+
+67 kao parametar 
+izaci ce -1
+jer to 6 se ne nalazi u tom indexu
+mozemo i string nebitno nego sam npc 
+i ako ga nema -1 pise
+
+al npr
+console.log(recenica.indexOf("smejnje"))
+ovo da bi napisali 
+ovde sam slovo izostavio 
+i ispisace -1 jer nije smejnje nego smejanje
+
+
+e sad ide 
+slice
+
+let seckanje = "I poz svima ljudi Mudja ovdee";
+
+console.log(seckanje.slice(0,4))
+
+ovde bi ispisalo I poz
+
+jer kao seckamo ceo string sem stringova od nultog pa do cetvrtog
+
+console.log(seckanje.slice(6))
+ovde bi ispisalo od sestog indexa pa do kraja
+
+mozemo i sa minusom
+
+
+console.log(seckanje.slice(-1))
+
+to ide od kraja
+znaci printalo bi poslednje slovo znaci e
+
+
+
+replace
+
+let npc_string = "mnogo si los";
+
+let dobar_string = npc_string.replace("los","npc")
+
+ovo zameni los sa npc 
+i onda ce bidi mnogo si npc
+
+
+prvi parametar je rec koju hocemo da zamenimo tjst string
+
+a drugi parametar je zamenjen string
+
+
+ovo je kod f string u python
+
+let ime = "Andrija"
+
+console.log(`Pozdrav majmuneeee ja sam ${ime},  i imam ${6+7} godina`)
+
+znaci tu mogu i operacije da se rade i varijable mogu da se pisu
+ko f string
+
+
+u JS imamo undefined promenjive i to je bukv nista
+npr
+let x;
+mi smo ovde napravili varijablu i za sad njen tip je underfined
+to je nacin kako JS kovori da ne zna sta je ovo 
+
+a null je isto nista al to pripada tipu podataka 
+
+
+
+MATHHHHHHH
+
+
+Math.PI
+
+Math.floor(23.9999)  23
+Math.Ceil(34.01) 34
+Math.Ceil(34.99) 34
+
+
+Math.random()
+
+ovo daje neki random broj
+od nule pa do 1
+
+
+evo kako mozemo neki random broj od 1 do 10
+
+Math.ceil(Math.random() * 10)
+
+znaci ceil zaokruzuje uvek na manji broj koji se nalazi izmedju
+bez obzira na decimalu
+
+znaci uzimamo neki random broj od 0 do 1
+
+i dobijemo npr
+0.525235326354272357
+
+i sad mi to pomnozimo sa 10
+da bi prvi broj bio 5
+i taj broj stavimo u ceil i bice 5
+
+
+
+Math.pow(2,3)
+
+ovo je dva na treci 
+
+>
+<
+<=
+>= 
+
+znaci npc isto ko python je sve 
+
+1 < -10
+false
+1 je vece znaci sve ko python bas npc
+
+
+==
+dva jednaka proverava da li je jednaka vrednost
+a ne i jednak tip podatka
+
+===
+tri jednaka proverava i dal je tip podatka jednak i dal je ista vrednost
+
+1 == "1"
+true(prebacuje ih u isti tip pa onda proverava)
+
+1 === "1"
+false(nisu isti tip)
+
+
+let input = prompt("ukucaj neki broj")
+console.log(input)
+
+izacice nam onaj popup prozorcic kao da ukucamo tu neki broj i to se
+cuva u varijablu
+
+let string_to_brojce = "67"; 
+let brojce = parseInt(string_to_brojce); 
+
+console.log(brojce); 
+
+ovako se pretvara string u int
+
+moze i 
+
+
+KRENULI SMO DA PISEMO KOD  BE U JS BE A NE U NPC BROWSER BEEEEEE
+
+<script src="script.js"></script>
+
+ovako se povezuje js za html-om
+
+znaci ovo na kraju body-a bi trebalo da se pise
+na kraju jer bilo bi dobro da se ucitaju prvo svi elementi pa tek onda
+npc JS da se ucita al ok
+
+
+IDEMO BE IFFF
+
+
+let godine = 65;
+
+if(godine > 18){
+
+    console.log("braooo decko imas preko 18 godine ti be cak imas ", godine)
+
+}
+
+
+znaci prosto be
+koe ima tu da se prica
+
+
+
+
+let broj = prompt("Daj neki broj")
+
+
+if(broj == 0){
+
+console.log("Nula je npc broj nemoj taj")
+
+}
+
+else if(broj % 2 == 0){
+
+console.log("Leii paran je")
+
+
+}
+
+else{
+
+console.log("Neparan je leiiiii svaka cast")
+
+}
+
+klasican npc else if i else
+znaci ko python onako npc je bas
+
+
+else if je elif
+a else else be default
+
+
+brate
+&&
+ovo ti je and 
+
+|| 
+ovo je ili 
+
+! 
+ovo je not 
+
+
+let password = prompt("Unesi sifru")
+
+
+if(password.includes(" ") || password.length >6){
+
+console.log("Brate be los password ne moze be jaoo")
+
+
+}
+else{
+    console.log("Gud boj")
+}
+
+includes(" ")
+
+je slicno kao indexof al bolje citljivije je 
+
+
+switch
+
+let dan = 4;
+
+switch(dan){
+
+case 1:
+    console.log("Pondeljak")
+
+case 2:
+    console.log("Utorak")
+
+case 3:
+    console.log("Sreda")
+
+case 4:
+    console.log("Cetvrtak")
+
+case 5:
+    console.log("Petak")
+
+}
+ovo je primer switch-a
+
+znaci imamo dan i to je kao parametar za te switcheve
+
+i sad ovo case:
+je ako je dan 1 ili sta vec
+i ako je dan 4
+a i imamo case 4:
+onda ce da printa cetvrtak
+ali i sve posle toga tjst do kraja
+jer on trazi case i kad nadje taj kao najmanji broj
+on ide sve do kraja dok se ne zavrsi ceo switch
+
+i da bi se to zustavilo tjst samo cetvrtak da ispisemo stavljamo break
+
+
+let dan = 4;
+
+switch(dan){
+/
+case 1:
+    console.log("Pondeljak")
+    break
+case 2:
+    console.log("Utorak")
+
+case 3:
+    console.log("Sreda")
+    break
+case 4:
+    console.log("Cetvrtak")
+    break
+case 5:
+    console.log("Petak")
+    break
+
+default:
+    console.log("Veze nemam ")
+}
+
+evo 
+i da ovo default je ako nema ni jedan case onda ovo odradi
+
+listeeeeeeeeeeeeeeeee
+
+let lista = [67,67,42,252,13,13,526,37]
+eve gu lista
+
+
+let lista = ["Ponedeljak", "Utorak", "Sreda"]
+
+console.log(lista[1]) - ovo je index liste
+console.log(lista.length) ovo je duzina liste #3
+
+lista[3] = "Cetvrtak"
+console.log(lista)
+
+mozemo i da dodamo cetvrtak na treci index
+
+a mozemo i da izmenimo neki postojeci
+
+lista[0] = "Pon."
+
+
+ako dodamo npr lista[67] = "Lei ne znam"
+znaci mi sno na 67. mestu dodali neki string
+i sad to ce i da se doda pre ovoga smo mi imali 4 stringa
+znaci lista.lenght je 4
+a sad kad smo dodali ovo na 67. mestu
+od petog stringa pa do 66. stringa bice prazan prostor
+i lista.lenght bi bio 67
+
+
+
+lista.push
+
+lista.push("leiii")
+lista.push("svaka cast", "idemoo")
+
+znaci ovo se dodaje na kraju liste ove elemente
+
+let lista2 = ['Andrija', 'Luka', 'Gordana', 'Aleksandar','Random guy']
+lista2.pop()
+console.log(lista2)
+
+pop() skida zadnji elemenat liste
+
+
+let lista3 = ['Andrija', 'Luka', 'Gordana', 'Aleksandar','Random guy']
+lista3.shift()
+console.log(lista3)
+
+shift() skida prvi element liste
+
+
+
+
+let lista4 = ['Andrija', 'Luka', 'Gordana', 'Aleksandar','Random guy']
+lista4.unshift("Leiii")
+console.log(lista4)
+
+unshift() on dodaje neki elekemt na pocetku liste
+
+
+
+
+let lista = [1,2,3]
+let lista2 = [4,5,6]
+
+
+let nova_lista = lista.concat(lista2)
+
+console.log(nova_lista)
+
+
+ovo brate spaja 2 lista u jednu
+
+
+let lista3 = [67,89,36,452,234]
+let revrsdddd_lista = lista3.reverse()
+
+console.log(revrsdddd_lista)
+
+ovako brate obrnuta lista 
+
+
+
+let lista4 = ["Plava", "Zuta", "Zelena", "Crvena", "Narandzasta"]
+
+console.log(lista4.slice(0,2))
+
+
+ovako kratimo listu
+ovo prvi index je pocetak a ovo kraj i sve ostalo ce da slicuje
+a kad bi samo jednu brojku uzeli npr 2
+onda bi uzela prva 2 indexa liste i slicali bi to i ono sto ostane ce
+printa
+
+
+let lista5 = ["Plava", "Zuta", "Zelena", "Crvena", "Narandzasta"]
+
+lista5.splice(1,"da be")
+
+console.log(lista5)
+
+
+
+ovako zamenjujemo npr zuta sa da be
+
+znaci ovo 1 je index koji menjamo a ovo da be je sta ubacujemo na mestu
+onoga gde smo izbacili zutu
+
+
+
+let listaa = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']; 
+
+
+listaa.splice(2, 1);
+console.log(listaa)
+
+sa splice takodje moz da izbacimo neki element liste
+
+
+ovo jedan je kolko elementa izbacujemo
+kad bi stavili 2 umesto jedinice
+izbacilo bi i C i D znaci za jos jedan desno index tjst +1
+
+
+
+DICTTTT tjst object 
+
+
+
+key value 
+
+
+
+
+let dicttt = {
+
+kalorije: 850 , ime: "Andrija", prezime: "Stosic"
+
+}
+
+
+znaci ovo kalorije ime prezime jeste key tjst kljuc
+
+a vrednost tjst value je ovo 850 "Andrija" ...
+
+
+let dnevnik = [
+  { kalorije: 850, ime: "Andrija", prezime: "Stosic" },
+  { kalorije: 900, ime: "Andrija", prezime: "Stosic" },
+  { kalorije: 1200, ime: "Andrija", prezime: "Stosic" }
+];
+
+console.log(dnevnik[1].kalorije)
+
+
+mozemo takodje i ovako znaci imamo listu i u listi imamo 3 dicta
+
+pa sad ovde smo printali drugi dict kalorije 
+
+
+let imena = {ide_gas: "losa" , ide_gass: "Jos gora"}
+
+console.log(imena)
+
+
+console.log(imena.ide_gas) ovako pristupamo 
+
+
+
+
+imena.ide_gass = "najgora" zamenjujemo vrednosti
+
+console.log(imena)
+
+
+
+
+
+for(let i = 1; i<=10; i++){
+
+
+console.log(i)
+
+}
+
+console.log("______________________________________________________________")
+
+for(let j = 100; j>0; j-=10){
+
+  console.log(j)
+
+}
+
+console.log("______________________________________________________________")
+
+for(let i = 25; i>0; i-=5){
+    console.log(i)
+}
+
+
+
+let zivotinjke = ["macka", "zeka", "kuce","ribice", "pticurina"]
+
+
+
+
+for(let i = 0; i<zivotinjke.length; i++){
+
+console.log(zivotinjke[i])
+
+
+}
+
+console.log("")
+
+
+const people = ["Scooby", "Velma", "Daphne", "Shaggy", "Fred"]; //DONT TOUCH THIS LINE!
+
+
+for(i = 0; i < people.length; i++){
+    
+console.log(people[i].toUpperCase())    
+    
+}
+
+
+
+for (let i = 0; i<10; i++){
+console.log(i)
+  for(let j = 0; j<=3; j++){
+    console.log( j)
+  }
+}
+
+brate beleske nema sta for petlja koe da pricam
+
+
+
+function pevaj(){
+
+console.log("Do")
+
+console.log("Re")
+
+console.log("Mi")
+
+}
+
+pevaj()
+
+
+
+function pozdravi(covek){
+
+console.log(`Zdravo, ${covek}`)
+
+}
+pozdravi("Stoshkeeee")
+
+
+function rant(message){
+    
+    for(let i = 0; i<=2;i++ ){
+        console.log(message.toUpperCase())
+    }
+    
+}
+rant("I hate beets")
+
+function ide_gasssssss(stringic,broj_ripita){
+prazno = ""
+  for(let i = 1; i<=broj_ripita;i++){
+    prazno += stringic
+  }
+console.log(prazno)
+}
+ide_gasssssss("hi",3)
+
+
+function lastElement(lista){
+    
+    return lista[lista.length-1]
+    
+}
+
+lastElement([3,5,7]) //7
+lastElement([1]) //1
+lastElement([]) //null
+
+
+
+DOMMMMMMMMMMMMMMM idemo breeeee
+
+
+
+znaci idemo
+
+ako hocemo da pristupimo nekom elementu u JS iz html-a
+ce koristimo getElementBy/getElementsBy
+
+imamo ih nekoliko 
+
+npr
+
+getElementById
+
+
+let image = document.getElementById("unicorn")
+
+evo kako izgleda i sad smo tu html sliku stavili u JS varijablu i sad moz koe 
+ocemo da radimo sa njom
+
+ovo Id je id od html elementa
+
+e sad imamo 
+
+getElementsByTagName
+
+ovo uzima vise elementa koji imaju isti tag naravno
+
+i kad bi neke elemente stavili u varijablu to bi bila lista zapravo
+
+let delovi_sajta = document.getElementsByTagName("div")
+
+isto je i 
+
+getElementsByClassName
+
+samo uzima elemente koje imaju istu klasu
+
+
+e sad imamo i nesto sto se zove querySelector
+
+
+tu je sintaksa ovakva
+
+document.querySelector("p")
+
+ovde smo uzeli prvi paragraf u sajtu 
+npr getElementsByTagName bi uzeo sve 
+al querySelector samo prvi koji se nalazi uzima
+
+i u zagradi mozemo sta hocemo da stavimo
+
+mozemo klasu
+.class
+#nesto_npc
+img
+i tako dalje
+
+e sad mozemo i ovaj fazon
+
+kad bi imali na sajtu 10 slike i hocemo preko query-a da uzmemo 4. sliku to ovako 
+radimo
+
+let slicka = document.querySelector("img:nth-of-type(4)")
+
+
+e a imamo i querySelectorAll
+
+to je bukv znaci da selektamo sve
+
+let slicke = document.querySelector("img")
+
+znaci svaka slika na toj stranici ce da se pokupi i stavlja se u listu
+
+______
+let naslov_tekst = document.querySelector("#naslov-stranice").innerHTML
+
+console.log(naslov_tekst)
+
+
+ovo je innerHTML
+znaci imamo varijablu i tu imamo id od nekog taga i ovo .innerHTML i to uzima tekst
+od tog elementa
+
+
+a mozemo i tekst da promenimo
+
+let naslov_tekst = document.querySelector("#naslov-stranice").innerHTML = "LEI"
+ovako
+
+
+naslov_tekst.innerHTML = "Training"
+moze i ovako 
+
+
+e ovo je gas
+
+let statistike = document.querySelectorAll(".vezba")
+
+for(let i of statistike){
+
+i.innerHTML = "Brao"
+
+}
+znaci selektovali smo sve elemente klase .vezba
+i kroz for petlju smo im svima promenili tekst u braoo
+
+
+
+naslov_tekst.innerHTML += ' dodajemoo'
+ovako mozemo i da dodamo na tekst neki nesto
+
+
+
+naslov_tekst.style.fontSize = "100px" 
+ovako menjamo velicinu teksta
+
+naslov_tekst.style.border = "5px solid blue"
+ovako dodajemo border
+
+e sad ucimo kako da dodajemo elemente preko JS
+
+let slika = document.createElement("img")
+slika.src = "random_slika.png"
+
+document.body.appendChild(slika)
+
+znaci prvo smo u JS-u napravili element koji ce da bude tipa img i stavili ga u varijablu
+a ovo slika.src je zapravo source slike verovao ti ili ne znaci kako ce da izgleda slika
+i ovo 
+document.body.appendChild(slika) je da smo tu sliku ubacili u body i ta slika je child od body taga
+
+
+
+e brate ovo je vez programerski
+
+let dugme = document.querySelector("#klikni_be")
+
+dugme.onclick = function(){
+
+console.log("brao kliknuo si me")
+
+}
+znaci brate idemo na dugme ima funkcija onclick i to znaci da kad kliknemo desi se neka funkcija koju mu mi damo
+
+i imamo jos puno funkcija kao sto su onclick
+
+npr imamo .onmouseenter
+
+
+
+let drugo_dugme = document.querySelector("#dugme2")
+
+
+drugo_dugme.addEventListener("click",function(){
+alert("Kliknu ga brao")
+})
+
+
+isto kao ovo je i addEventListener samo sto kad mi npr da kad kliknemo na neko dugme i da bi imali 2 funkcije koje
+ce se desiti ako ga kliknemo ako imamo addEventListener onda ce se te 2 izvrsiti
+a kad bi imali isto 2 funkcije al bi koristili ono element.click onda bi se samo poslednja izvrsila
+
+
+
+
+
+function pravi_boju(){
+    let r = Math.floor(Math.random() * 255) + 1;
+    let g = Math.floor(Math.random() * 255) + 1;
+    let b = Math.floor(Math.random() * 255) + 1;
+    return `rgb(${r},${g},${b})`;
+}
+
+let menjanje = document.querySelector("#magija");
+menjanje.addEventListener("click", function(){
+    document.body.style.backgroundColor = pravi_boju();
+});
+
+
+
+let tekstici = document.querySelectorAll(".klikmi")
+let dugmeta = document.querySelectorAll(".bojudamenjas"); 
+
+for(let dugme of dugmeta){
+    dugme.addEventListener("click",menjaj)
+}
+for(let tekst of tekstici){
+    tekst.addEventListener("click",menjaj)
+}
+
+
+
+
+ 
+// for(let dugme of dugmeta){
+//     dugme.addEventListener('click', function(){
+//         console.log("Kliknuo si");
+//         dugme.style.backgroundColor = pravi_boju();
+//     });
+// }
+
+
+
+function menjaj(){
+    this.style.backgroundColor = pravi_boju()
+    this.style.color = pravi_boju()
+    
+}
+
+
+let input_type_text = document.querySelector("#gmasi")
+
+
+let rec = ""
+
+input_type_text.addEventListener("keydown",function(a){
+    let slovo = a.key
+    if(slovo == "Enter"){
+    console.log(rec)
+    rec = ""
+    }
+    rec+=slovo
+})
+    
+
+
+
+
+input_type_text.addEventListener("keydown",function(a){
+    let slovo = a.key
+    if(slovo == "Enter"){
+    console.log(rec)
+    rec = ""
+    }
+    rec+=slovo
+})
+    
+let forma = document.querySelector("#selterNEKI")
+let sadrzaj = document.querySelector("#sadrzajj")
+
+forma.addEventListener("submit",function(e){
+e.preventDefault();
+console.log(sadrzaj.value)
+
+})
+
+ovde koristimo formu
+
+forma sluzi da neko moz da ubaci podatke 
+i sad ti podaci se cuavju po defaultu na sajtu tjst na drugom url-U
+
+i da nas nebi izbacivalo iz  stranice gde jesmo 
+koristmo ovo 
+e.preventDefault();
+
+i kad kliknemo dugme umesto da nas prebaci na durgu stranicu tjst drugi url,
+ostacemo na toj stranici a ispisace se podaci
+
+ 
+
+
+
+let forma_zaMace = document.querySelector("#mackeFORM")
+let input_zaMace = document.querySelector("#input_macka")
+let lista_macaka = document.querySelector("#lista_macaka")
+
+forma_zaMace.addEventListener("submit",function(e){
+
+let ime_mace = input_zaMace.value
+let li = document.createElement("li")
+li.textContent = ime_mace
+e.preventDefault()
+if(input_zaMace.value == ""){
+    console.log("Ne moz be prazno glupane")
+}
+else{
+lista_macaka.appendChild(li)
+
+}
+
+})
+
+
+evo neka logika ja sam sto sam radio
+
+
+_____
+
+lista_macaka.addEventListener("click",function(elemenat){
+
+elemenat.target.remove()
+
+
+})
+sta sam ja ovde uradio
+
+znaci uzeo sam listu_macaka
+to je zapravo UL tag napravljen u htmlu
+i sad ja tu mogu da ubacim imena macaka iz koda gore
+i napravio sam ovde kad kliknem na jednu od imena da se to ime obrise
+
+to radim ovako
+elemenat.target.remove()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

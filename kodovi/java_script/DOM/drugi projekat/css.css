@@ -1,0 +1,125 @@
+body {
+    background: radial-gradient(circle at center, #0f2027, #0b1418);
+    margin: 0;
+    color: white;
+    font-family: 'Oswald';
+}
+
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 50px;
+    letter-spacing: 2px;
+}
+
+
+#glavno {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    margin-top: 50px;
+}
+
+
+#timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#circle {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 8px solid rgba(0,255,255,0.2);
+
+    box-shadow:
+        0 0 20px cyan,
+        inset 0 0 30px cyan;
+}
+
+
+#clock {
+    display: flex;
+    gap: 10px;
+    font-size: 70px;
+    font-family: 'Archivo Black';
+}
+
+
+#sesije {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#sesije p {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+#sesije h2 {
+    font-size: 40px;
+}
+
+
+#dugmici {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 60px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 2px solid cyan;
+    background: transparent;
+    color: cyan;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+#start_dugme {
+    background: cyan;
+    color: black;
+    box-shadow: 0 0 20px cyan;
+}
+
+
+#reset_dugme {
+    border-color: red;
+    color: red;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px cyan;
+}
+
+
+button:active {
+    transform: scale(0.95);
+}
+
+
+#set_timer {
+    flex-basis: 100%;
+    max-width: 200px;
+}

@@ -1,0 +1,684 @@
+znaci bate
+
+<b>ihiahfhasf</b> ovo ti je bolidiran tekst 
+
+quo amet reprehenderit vero dignissimos eaque! 
+Neque provident labore <b>a sint quisquam suscipit mollitia fugit? Nemo!
+
+npr ja sad b tag nisam zatvorio i ako ne zatvorim do kraja teksta ce bude bald
+
+
+<p> - paragraf lei zamisi 
+
+npr
+
+
+imam tekst 
+
+quo amet reprehenderit vero dignissimos eaque! 
+Neque provident labore <b>a sint quisquam suscipit mollitia fugit? Nemo!
+npr ja sad b tag nisam zatvorio i ako ne zatvorim do kraja teksta ce bude bald
+
+quo amet reprehenderit vero dignissimos eaque! 
+Neque provident labore <b>a sint quisquam suscipit mollitia fugit? Nemo!
+npr ja sad b tag nisam zatvorio i ako ne zatvorim do kraja teksta ce bude bald
+
+i ja sam namerno turio razmak al kad ga pokrenes prc
+nece bude odvojeno 
+
+i onda bagim turis paragraf ovako 
+<p>
+quo amet reprehenderit vero dignissimos eaque! 
+Neque provident labore <b>a sint quisquam suscipit mollitia fugit? Nemo!
+npr ja sad b tag nisam zatvorio i ako ne zatvorim do kraja teksta ce bude bald</p>
+<p>quo amet reprehenderit vero dignissimos eaque! 
+Neque provident labore <b>a sint quisquam suscipit mollitia fugit? Nemo!
+npr ja sad b tag nisam zatvorio i ako ne zatvorim do kraja teksta ce bude bald</p>
+
+e to je to sad su odvojeni
+
+
+e sad
+
+znaci ovako brate
+
+mi imamo nesto npc zove se h tag
+
+imamo h1 h2 h3 h4 h5 h6
+i od 1 je najveci pa 6 najmanji
+
+<h1>LEI kao neki naslov</h1>
+
+
+<h2>Lii podnaslov</h2>
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam dolorum quo sunt Neque
+<h3>leiiiii podnaslov podnaslova</h3> dignissimos accusantium eos explicabo nam excepturi totam veniam doloribus, dicta cum maiores reiciendis blanditiis! Mollitia, quae ab.
+Lii podnaslov
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam dolorum quo sunt Neque
+<h3>leiiiii podnaslov podnaslova</h3> dignissimos accusantium eos explicabo nam excepturi totam veniam doloribus, dicta cum maiores reiciendis blanditiis! Mollitia, quae ab.
+
+
+ovo h2 je manji tekst od h1
+a h3 jos manji
+
+i tako ja si sad mogu do h6 pisem 
+
+
+<!DOCTYPE html>
+
+on kao sluzi da oznacis da koristis html file 
+
+<html> to je ono skroz gore sveee
+
+<head> to je sve sto se desava u pozadini
+
+<tittle> to je ono gore na onaj prozorcic u google sto ga mozes zatvoris i to je
+zapravo ime toga to ce da pise sta vec kazes
+
+
+<body> to je sve sto moze da se vidi 
+na krajju sve se ovako pise
+
+
+
+<!DOCTYPE html>
+
+<head>
+<html>
+    <title>Document</title>
+</head>
+    <body>
+
+        ovde je sve zivo 
+
+    </body>
+</html>
+
+i da <!DOCTYPE html> je tag koji se ne zatvara
+
+
+
+LISTE BEEEEE
+
+
+
+
+<h1>Sigme</h1>
+
+<ul>
+
+<li>Mare</li>
+<li>Mic</li>
+<li>Cvetko</li>
+<li>Danke</li>
+</ul>
+
+
+eve su LISTE
+e sad znaci prvi tag je <ul>
+
+i u taj tag stavljamo <li> tag
+e sad ako koristimo ul tag to je jedna vrsta LISTE
+imamo i <ol> tag za listu
+e sad razlika:
+
+<ul>
+
+ovo <li> su elementi liste znaci u listi bice mare mic ....
+i oni ce da budu prikazani tacka pa lista
+
+a ovo h1 je ono msm kao naslov
+
+<ol>
+
+<li>Mare</li>
+<li>Mic</li>
+<li>Cvetko</li>
+<li>Danke</li>
+</ol>
+
+e sad ovo je ol lista
+
+i <ol> lista nece da prikaze ovako
+
+.Mare
+.Mic itd...
+
+nego ovako 
+
+1.Mare
+2.Mic
+3.Cvetko
+4.Danke
+
+znaci ova <ol> lista radi sa brojevima a ova <ul> sa tackom samo
+
+znaci tacka pa element za <ul> a brojevi za <ol>
+
+
+
+<h1>Sigme</h1>
+
+<ol>
+    <li>Mare</li>
+    <li>Mic</li>
+    <li>Cvetko</li>
+    <li>Danke</li>
+</ol>
+
+<h1>Cek be</h1>
+
+<ul>
+    <li>Marko
+        <ul>
+            <li>Smege</li>
+            <li>Koarka</li>
+        </ul>
+    </li>
+
+    <li>Botovi
+        <ul>
+            <li>leii</li>
+            <li>ocu pitam se</li>
+        </ul>
+    </li>
+</ul>
+
+
+ee ovo su bile liste u liste znaci lei
+
+
+
+
+
+
+
+<a>
+
+<a  href="http://www.google.com"> ja sam link kao lei brao</a>
+
+evoo 
+znaci ovo sluzi za linkove ovo sto pise ja sam link kao lei brao je prikazan
+kao tekst i kad kliknes na taj tekst(on izgleda po defaultu plavkasto i podvuceno)
+idemo na google.com breeeeeeeee
+
+<img src="" alt="">
+
+ovako se slike prave
+
+scr je source od slike gde je lokacija od slike 
+
+a alt je opis slike
+
+
+<!-- lieiii ovo su kao neki komentari leleee bate -->
+
+ovako se pisu komentari ko u python
+
+#leiii 
+
+tako i ovde
+<!-- lieiii ovo su kao neki komentari leleee bate -->
+
+
+<span>
+
+to je kad imas neki tekst npr:
+
+da pravis jaja turis tiganj ukljucis ga turis jaja i sir mutis mutis i onda dobijas
+kajganu npc
+
+i ja sad u taj span mogu da npr stavim jaja tiganj sir mutis kajganu
+i posle u css mogu da ih npr obojim ili oznacim nekako 
+
+<hr> - on se ne zatvara nikad i zapravo pravi liniju onakvu npr preko celog sajta
+<br> - isto se ne zatvara nika i on samo napravi razmak 
+
+<h3>Evo jedan super script</h3>
+
+<h4>3<sup>2</sup> + 4<sup>2</sup> = 5<sup>2</sup></h4>
+ovaj tag <sup> dize neki broj malo kao znas
+
+
+ako hocu da koristim neke npc znake kao > < }{ npr copyright znak onaj 
+to se pise tesko na tastaturi il ne moze i npr
+<h1> 1 < 6</h1> - ovo ce radi ali moze u buducnosti u kodu da izazove probleme
+
+i zato umesto < koristimo
+
+<h1> 1 &lt; 6 </h1>
+
+pocinjemo uvek sa & a zavrsavamo sa ;
+i to se na net nalaze te cake za to ne uce se napamet
+
+EMMET 
+
+ol>li>li>li
+
+TABELEEE
+
+<table>
+
+<tr>
+
+<th>Zivotinja</th>
+<th>boja</th>
+<th>tezina</th>
+
+
+</tr>
+
+<tr>
+<td>Psic</td>
+<td>plava</td>
+<td>3kg</td>
+</tr>
+
+
+<tr>
+<td>Macka</td>
+<td>siva</td>
+<td>2kg</td>
+</tr>
+<tr>
+
+
+    
+<td>Zeka</td>
+<td>beo</td>
+<td>1kg</td>
+
+
+
+</tr>
+
+</table>
+
+
+
+znaci ovako se prave tabele 
+
+prvo <table> tag i sad u njega si ide svasta
+
+da bi zapravo napravili red mi stavljamo <tr> tag
+znaci to je ono u tabeli od levo do desno
+
+e sad unutar toga pisemo <td> tag i to je su elementi kao u tom redu
+
+i to je uglavnom to al samo sada mi imamo kao u onaj prvi red
+nesto glavno kao sto je zapravo ime tih kolona posle 
+i to se uvek pise u prvom redu 
+i zato na pocetku opet se otvara <tr> tag al unutra ne ide <td>
+nego ide <th> i to je kao naslov i taj tekst unutra je po defaultu baldiran
+
+
+e sad 
+
+<thead>
+i 
+<tbody>
+
+to zapravo nista ne radi 
+nego samo oznacava npr
+
+<thead> stavlajmo u onoj glavnoj koloni imena sto oznacava gde se stavlaju i <th> 
+a <tbody> je sve ostalo podaci o toj koloni 
+
+evo gde se stavlja u kodu 
+
+
+
+
+<table>
+
+<thead>  ########
+<tr>
+
+
+<th>Zivotinja</th>
+<th>boja</th>
+<th>tezina</th>
+
+
+</tr>
+</thead> ########
+
+
+<tbody>  ########
+<tr>
+<td>Psic</td>
+<td>plava</td>
+<td>3kg</td>
+</tr>
+
+
+<tr>
+<td>Macka</td>
+<td>siva</td>
+<td>2kg</td>
+</tr>
+<tr>
+
+
+
+<td>Zeka</td>
+<td>beo</td>
+<td>1kg</td>
+</tbody>  ########
+
+
+</tr>
+
+</table>
+
+
+eeee sadddd ovo je tuff
+
+<h1>Druga lista</h1>
+
+<table>
+
+<thead>
+<tr>
+
+
+<th rowspan="2">Zivotinja</th>
+<th rowspan="2">boja</th>
+<th colspan="2">tezina</th>
+
+<tr>
+<th>KG</th>
+<th>LB</th>
+</tr>
+
+
+</tr>
+</thead>
+
+
+<tbody>
+<tr>
+<td>Psic</td>
+<td>plava</td>
+<td>3kg</td>
+<td>6</td>
+</tr>
+
+
+<tr>
+<td>Macka</td>
+<td>siva</td>
+<td>2kg</td>
+<td>4</td>
+</tr>
+<tr>
+
+
+
+<td>Zeka</td>
+<td>beo</td>
+<td>1kg</td>
+<td>2</td>
+
+
+</tbody>
+
+
+</tr>
+
+</table>
+
+
+
+
+znaci ja sam ovde kolonu tezina podelio na jos dve
+kg i pounds
+
+to sam uradio tako sto prvo sam u svaki tr tjst kolonu u tbody
+stavio pounds podatak jer ga nije bilo pre
+
+onda sam u thead napravio jos jedan tr sa th tagovima kg i p(pounds)
+
+i onda sam za ove th tagove prve u prvom tr stavio ovo 
+
+<th rowspan="2">Zivotinja</th>
+<th rowspan="2">boja</th>
+<th colspan="2">tezina</th>
+
+rowspawn znaci da ta sekcija zauzima 2 reda
+a colspan 2 kolone
+
+<form action=""></form> - brate veze nemam ono gg
+
+
+<form action="">
+
+    <input type="text", placeholder="username">
+    <input type="password", placeholder = "password">
+    <input type="color">
+    <input type="month">
+    <input type="number">
+    <input type="time">
+
+
+
+</form>
+
+ovo je input ono msm kad kucas neke podatke u nesto kontas 
+
+type text je obican tekst
+
+type password je isto tekst al kad kucas u to nesto ne vide se slova 
+nego tackice(kontas)
+color je kao color picker
+month ono kad biras datume
+time vreme am/pm sati min sek
+number imas ono +/- i uvecavas broj za 1 il ga smanjujes i ne moz da kucas broj tu 
+nego samo preko strelica za +/-
+
+
+placeholder je kad npr kucas neki tekst pa pre nego da kucas 
+pise ti nesto npr username il password
+
+
+
+<form action="">
+
+
+    <label for="username">Ukucaj ime</label>
+    <input id = "username" type="text", placeholder="ime">
+
+
+</form>
+
+forma je zapravo mesto gde se cuvaju inputi npr tekstovi dugmeta checkboxovi itd...
+
+label on ima nesto u sebi for = "username"
+i to je jednako sa id od input taga sto je zaprravo msm mesto gde se neki podaci 
+upisuju
+
+znaci imaju isti id i spojeni su zajedno
+i kad kliknemo na ukucaj ime tekst tjst na taj label
+odma ce da nam se selektuje input i mozemo odma da krenemo da kucamo
+
+
+
+<button>Potvrdi be</button>
+ovako se prave dugmici 
+
+tekst je Potvrdi me
+
+e sad npr
+
+<form action="http://www.google.com">
+
+<button>Potvrdi be</button>
+
+</form>
+
+kad bi imali dugme u form tagu 
+kad bi kliknuli na njega zapravo ce da nas odvede na google
+zbog action = "http://www.google.com"
+tu moz sta oces da turis
+
+
+<button name = "brao">Klikk</button> mozemo i ime da im dajemo 
+i to ce posle u JS da znaci 
+
+
+
+
+<input type="checkbox" name="agree" id="agri">
+<label for="agri">ae be brate cekiraj</label>
+<button>potvrdii</button>
+</form>
+
+
+cekbox
+
+
+    <form action="/birds">
+
+
+        <input type="checkbox" name="agree" id="agri">
+        <label for="agri">ae be brate cekiraj</label>
+        <button>potvrdii</button>
+    </form>
+
+eve ga nista posebno(sepc (liii))
+
+spajamo ga sa label da bi na text moglo da se klikne i tolko bate ako potvrdimo
+sa dugme na adresu tura /birds
+
+
+evo oni tuff checkboxovi
+
+   <form action="/birds">
+
+        <input type="radio" name="isto_ime" id="xs" value = "xs">
+        <label for="xs"> XS</label>
+        <input type="radio" name="isto_ime" id="s" value = "s">
+        <label for="s"> S</label>
+        <input type="radio" name="isto_ime" id="m" value = "m">
+        <label for="m"> M</label>
+        <button>li</button>
+
+    
+
+    </form>
+
+ovo je mnogo vise tuff jer brate ima i value to znaci da kad cekiramo i idemo sa
+dugme li msm ako kliknemo na njega pisace tamo nesto = value tjst xs ili s ili m
+
+
+
+    <form action="/birds">
+
+        <label for="rucak">Selektaj rucak(glaaaaan sam)</label>
+        <select name="rucak" id="rucak">
+            <option value="riba">Riba</option>
+            <option value="stejkk_leii">Stejkkk leii</option>
+            <option value="vedzi_burger">umesto jogurt i pola kile burek(srry)
+            <option value="" selected>--PLIZ---CUZ--AN---OPSN</option>
+            </option>
+
+        </select>
+        <button>sryyyy</button>
+        
+
+
+    </form>
+
+
+e ovo je ono choose an option
+
+znaci sve gg u form je u label je 
+
+i prvo imas <select> tag mora ima id i sa value od sledeceg taga 
+pa onda <option> tag to kad kliknes pa ti se opcije posalju 
+
+
+<option value="" selected>--PLIZ---CUZ--AN---OPSN</option>
+
+ovo ti sluzi da ti po defaultu bez ista da radis bude stavljeno tu 
+i nema value i to je po defaultu tu zbog ovog selected funkcije u tagu
+
+
+
+npr 
+kad kucamo tekst neki 
+i kad potvrdjujemo sa dugmetom to da se informacije salju serveru
+
+mi mozemo da stavimo jos nesto 
+i to je deo HTML5
+
+npr
+
+required-to znaci da mora da se popuni
+maxlenght = "20" - ovo je najveca duzina reci
+minlenght = "5" - a ovo najmanja
+
+
+
+ovo mi reko gpt
+
+div → kada nema poseban meaning
+
+span → za mali deo teksta
+
+header → vrh sajta
+
+nav → meni
+
+main → glavni deo
+
+section → sekcija
+
+article → post
+
+footer → dno
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

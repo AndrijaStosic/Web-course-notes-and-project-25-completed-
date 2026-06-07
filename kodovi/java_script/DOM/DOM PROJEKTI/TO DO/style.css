@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, rgb(205, 106, 212), rgb(138, 56, 168), rgb(127, 34, 138));
+}
+
+
+#dodavanje{
+    display: flex;
+    gap: 10px;
+    border: 3px solid white;
+    background-color: rgb(215, 192, 228);
+    padding: 20px;
+    width: 350px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+#stavka{
+    flex: 1;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 18px;
+    outline: none;
+}
+
+
+#dodaj{
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    background-color: rgb(172, 35, 226);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#dodaj:hover{
+    transform: scale(1.05);
+    filter: brightness(0.9);
+}
+
+#dodaj:active{
+    transform: scale(0.95);
+}
+
+
+#lista{
+    margin-top: 20px;
+    width: 350px;
+    list-style: none;
+}
+
+#lista li{
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    width: 70%;
+    word-break: break-word;
+}
+
+
+#lista button{
+    width: 25%;
+    margin-left: 5%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: crimson;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#lista button:hover{
+    background-color: darkred;
+}

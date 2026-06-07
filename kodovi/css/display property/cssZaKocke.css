@@ -1,0 +1,56 @@
+#sredina{
+
+
+background-color: violet;
+width: 100px;
+height: 100px;
+position: fixed;
+border: 7px solid black;
+
+top: 0px;
+left: 50%;
+
+
+
+}
+
+
+div{
+
+background-color: blueviolet;
+width: 100px;
+height: 100px;
+
+border: 7px solid lime;
+
+margin: 30px;
+
+display: inline-block;
+
+border-radius: 20px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

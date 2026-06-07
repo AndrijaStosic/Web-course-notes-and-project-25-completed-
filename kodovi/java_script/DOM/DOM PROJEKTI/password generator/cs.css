@@ -1,0 +1,39 @@
+body{
+
+
+background: linear-gradient(rgb(40, 56, 201),rgb(57, 39, 194),rgb(85, 43, 181),rgb(87, 143, 186));
+background-attachment: fixed;
+background-repeat: no-repeat;
+
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+
+}
+
+main{
+
+display: flex;
+flex-direction: column;
+gap: 60px;
+
+
+justify-content: center;
+align-items: center;
+
+border: 2px solid black;
+border-radius: 20px;
+
+height: 300px;
+width: 400px;
+
+}
+
+
+
+
+
+
+
+

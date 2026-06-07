@@ -1,0 +1,1177 @@
+opaaaaaa csssss 
+
+
+znaci prvo za pocetak mora linkujemo html file sa css fileom 
+<link rel="stylesheet" href="style.css">
+
+znaci to se ovako radi be brate
+
+bitan je href to je putanja do css filea 
+
+
+to se u html kuca be u head tagu preciznije
+
+
+
+
+h1{
+
+color: indigo;
+
+}
+
+svaki h1 tag je u indigo boju be 
+
+
+button{
+
+
+color: gold;
+
+}
+
+
+p{
+    color: olivedrab;
+}
+
+
+znaci uglavnom ovo boji slova 
+
+
+h1{
+text-align: center;
+font-weight: normal;
+
+
+}
+
+ovo text-align centar znaci da ga stavljamo na centar 
+
+moze i 
+
+text-align: left;
+text-align: right;
+
+
+ovo font-weight je debljina teksta normal je stavljeno na 400 a deafault font za h1
+je 900
+
+h1{
+    text-decoration: underline; -ovo podvalici crtu h1 tagu
+}
+
+moze i text-decoration: overline; ovo ovo je isto samo gornju crtu ispred h1 taga
+
+moze i 
+
+h1{
+    text-decoration: line-through; - ovo ide kroz h1 tag
+}
+
+h1{
+    text-decoration: blue line-through wavy;
+}
+takodje ispred mozemo da stavimo i boju te linije 
+a ovo wavy je zapravo kakva je linije ovde ce biti talasasta
+
+
+dobar primer koji se zapravo koristi
+
+
+<a href="nigde">Klikni na link bez podvucene crtke wow</a>
+
+imamo <a> i link i to je po defaultu podvuceno i mi uradimo ovo:
+
+a{
+
+text-decoration: none;
+
+}
+
+i vise nije podvuceno
+
+
+p{
+
+line-height: 2;  - ovo pravi razmak izmedju paragrafa(lepse izgleda nego deafault)
+
+}
+
+
+letter-spacing: 10px; - razmak izmedju slova
+
+
+
+font-size: 50px;     - ovako velicina fonta
+
+font-family: Arial, Helvetica, sans-serif;   - fontovi 
+imamo prvi Arial i to je glavni font al ako neki sistem ne moz da ucita taj font
+onda ce proba Helvetica pa i taj ako ne moz sans-serif 
+
+
+
+*{
+
+color: blue;
+
+}
+
+ovo * oznacava za sve bukvalno svaki element ce ima plavu boju
+
+h1,h2{
+
+color: blue;  ovo je za svaki h1 i h2 elemenat
+    
+}
+
+button{
+
+font-size: 30px;    pravi dugme vecim
+
+}
+
+#nesto{
+
+ovo je css za id
+
+}
+
+.nesto{
+
+ovo je css za klasu
+
+}
+
+
+li a{
+
+color:blue;
+
+}
+
+ovo li a je za svaki <a> element koji se nalazi u li
+
+
+.klasa a{
+}
+moze i ovo 
+
+h2+button {
+
+}
+
+
+
+ovo zapravo znaci izaberi button koji dolazi ODMAH posle h2
+
+
+
+div > li {
+    color: red;
+}
+
+ovo selektuje svu li koja su parent diva
+
+
+
+input[type = "password"]{
+
+color:blue;
+
+}
+
+na primer
+imamo ovo
+
+<input type="password">
+
+znaci imamo input i to type password
+u css prvo stavlajmo input jer je to tag pa u zagradi tjst uglase[]
+za type da je jednako passworrd i stavljamo mu plavu boju
+i to su za one tackice to ce biti plava boja
+
+
+psuedo classss
+
+e sad ovo psuedo nesto npc 
+
+button:hover{
+background-color: black;
+color: white;
+}
+
+npr
+
+:hover  je psuedo klasa
+sve one pocinju sa : 
+
+i ovo znaci da kad misem predjem preko svih dugmeta kome je ovo dodeljeno ce se
+promeni u crno i slova u belo samo dok je mis na dugmetu 
+
+button:active{
+background-color: gray;
+color: black;
+}
+
+ovo je npr kad klikenmo na dugme
+
+
+
+p:nth-of-type(3n){
+
+background-color: beige;
+
+}
+
+
+npr ako imamo neku klasu i u tu klasu imamo puno p taga
+
+i npr ova funkcija nam stavlja background-color na svaka 3 paragrafa
+
+
+p:nth-of-type(3){
+
+background-color: beige;
+
+}
+
+ovo 3 bez n bi bilo samo treci elemenat da ima tu klasu
+
+
+
+
+p::first-letter{
+    font-size: 50px;
+}
+
+
+npr svako prvo slovo paragrafa da bude 50px
+
+
+div{
+
+width: 100px;
+
+}
+
+
+div{
+
+width: 150px;
+
+}
+
+ovo je da smanjimo div da ne bude preko celog nego malko onako
+
+#jedan{
+
+background-color:#09637E ; -ovo je pozadina 
+border-style: solid; -ovo style od bordera  je zapravo njegov oblik solid je kvadrat
+border-color: #BBCB2E;-ovo je na kraju pordera boja ne unutra
+box-sizing:border-box; - ovo je da bude border velicinom slova da bude tacno tolko
+}
+
+
+#dva{
+
+background-color:#088395;
+border-style: solid;
+border-color:#BBCB2E ;
+box-sizing: border-box;
+}
+
+
+#tri{
+
+background-color: #7AB2B2;
+border-style: solid;
+border-color:#BBCB2E ;
+box-sizing: border-box;
+}
+
+
+
+border-left-width: 8px;  - sa leve strane bordera debljina je veca 
+border-left-color: #2bacc0; - leva strana bordera ima drugu boju
+
+
+moze i ovako da se pravi border
+
+
+#tri{
+background-color: #7AB2B2;
+border: 4px solid black;
+}
+
+znaci border pa prvo debljina pa onda kakav je oblik bordera
+pa boja bordera na kraju
+
+
+jos jedna funkcija za border koja je dobra
+
+box-shadow: 3px 3px 10px blue;
+
+znaci ovo prva 2 su za x i y 
+ovo 10px je senka kolika ce da bude jaka 
+i blue je boja
+
+
+pading je razmak izmedju necega unutar nekog elementa
+
+imamo samo padding pa neka merna jedinica sto je razmak za svaku stranu 
+a imamo i 
+
+pading-left
+pading-right
+pading-top
+pading-bottom
+
+takodje moze i ovako npr
+
+padding: 5px 1px 0 2px;
+
+ovo prvo je za gore pa onda desno pa dole pa levo
+kao na satu sto idu kazaljke
+
+moze i ovako
+
+padding: 5px 10px;
+
+prvo je vertikalno a onda horizontalno
+
+
+margin je razmak izmedju 2 il vise elemenata
+
+isti su svi faznoni ko i za padding
+
+
+u css za elemente mozemo da im stavimo nesto sto se zove display
+
+i sad imamo 3 glavne vrste
+
+inline 
+block
+i
+inline-block
+
+kad bi neki element bio inline
+sirina,duzina,margin ili padding uopste ne rade(rade al samo horizontalno)
+za njih to uopste nece da radi
+ali oni se nalaze u jednom redu
+
+
+onda imamo block
+
+kod njih radi i sirina i duzina i margin i padding
+ali oni se nalaze jedan ispod drugog i zauzimaju ceo red website-a
+iako nisu toliko veliki
+
+
+i imamo inline-block
+to su elementi gde sve radi(sirina,duzina,margin,padding)
+ali se ponasaju kao inline sto znaci da mogu da budu jedan pored drugog
+u istom redu
+
+
+
+to se dodaje ovako
+
+display:inline;
+display:block;
+display:inline-block;
+
+
+
+boju mozemo da dodajemo uz pomoc rgb-a
+al mozemo da koristimo i rgba
+
+tu ima 4 broja 
+
+rgba(255,255,255,0,7)
+
+ovo 0.7 je svetlina neke boje kad bi bilo na 0 bila bi bela boja
+
+a 1 bila bi jednaka sa rbg(255,255,255)
+
+EEEEE ovo je vec css
+
+
+
+#sredina{
+
+
+background-color: violet;
+width: 100px;
+height: 100px;
+position: static;
+border: 7px solid black;
+
+position:static;
+
+
+}
+
+
+div{
+
+background-color: blueviolet;
+width: 100px;
+height: 100px;
+
+border: 7px solid lime;
+
+margin: 30px;
+
+display: inline-block;
+
+border-radius: 20px;
+
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cssZaKocke.css">
+</head>
+<body>
+    
+<section class="lei">
+
+<div></div>
+<div id="sredina"></div>
+<div></div>
+
+</section>
+
+
+
+
+</body>
+</html>
+
+
+imamo 3 diva u section tag
+
+zbog display inline-black su u jednom redu sva 3 
+
+i sad ucimo position property
+
+znaci imamo u divu koji ima id sredina
+stavljamo position:static;
+
+
+i to je deafault i to nista ne menja
+
+eee a gle sad position:relative;
+
+
+#sredina{
+
+
+background-color: violet;
+width: 100px;
+height: 100px;
+position: relative;
+border: 7px solid black;
+
+top: 50px;
+left: 60px;
+
+
+
+}
+
+position: relative;
+
+sad mozemo da stavljamo npr top left bottom right
+
+i ovo top 50px ga je pomerilo za 50 pixela dole
+
+a ovo left ide 60px desno
+
+ovo je brutano be 
+
+
+
+eeee ovo je pa jos brutalnije
+
+
+#sredina{
+
+
+background-color: violet;
+width: 100px;
+height: 100px;
+position: fixed;
+border: 7px solid black;
+
+top: 0px;
+left: 50%;
+
+
+
+}
+
+znaci position:fixed;
+
+to znaci kad npr mozemo da skrolamo na nas web
+
+to ce skrolati i sa nama taj div to je mnogo korisno
+nece da se pomera iako skorlamo uvek cemo da ga vidimo
+
+to je dobro za nav bar
+
+
+
+lii kako kul
+
+
+.krug{
+
+background-color: brown;
+border: 5px solid black;
+border-radius: 50%;
+
+height: 150px;
+width: 150px;
+
+transition: 1s;
+}
+
+
+
+
+.krug:hover{
+
+
+background-color: chocolate;
+border-radius: 45%;
+
+
+}
+
+.krug:active{
+
+background-color: burlywood;
+border-radius: 30%;
+
+}
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stajl.css">
+</head>
+<body>
+    
+
+<div class="krug"></div>
+
+
+</body>
+</html>
+
+
+
+znaci imamo ovde jedan div klasa je krug
+
+i sad on ima sve stavke kako treba
+i ima znaci kad predjemo misem preko njega promeni boju i malo oblik za 
+5%
+isto tako i kad kliknemo na krug
+
+e sad u samo klasi kruga tjst diva imamo ovo
+
+transition: 1s;
+
+to znaci da npr kad idemo hover preko njega njemu ce da treba 1s
+da se prebaci u to sto smo mu rekli
+i to je kao malo sporije i lepse je mnogo nego od jednom
+
+
+.krug2:active{
+
+
+margin-left: 100px;
+
+
+}
+
+npr kad klikem na njega ide desno za 100px 
+jos kad stavis transition brutalno je
+
+
+
+h1{
+
+color: blueviolet;
+background-color: darkgoldenrod;
+
+border: 5px solid black;
+
+transition: 1s;
+width: 175px;
+margin: 20px auto;
+}
+
+
+
+section:first-of-type h1:nth-of-type(1){
+
+transform: rotate(45deg);
+
+
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stileee.css">
+</head>
+<body>
+    
+
+<section>
+
+<h1>IDEMOOO</h1>
+<h1>IDEMOOO</h1>
+<h1>IDEMOOO</h1>
+<h1>IDEMOOO</h1>
+
+</section>
+
+<section>
+
+<h1>IDEMOOO</h1>
+<h1>IDEMOOO</h1>
+<h1>IDEMOOO</h1>
+<h1>IDEMOOO</h1>
+
+</section>
+
+</body>
+</html>
+
+
+znaci  uci se transform
+
+imamo 2 sekcije po 4 h1 tagova
+
+
+i sad u css stavili smo znaci od sekcije prve h1 koji je prvi po redu da se rotira za 
+45 stepeni
+
+transform: rotate(45deg); 
+evo
+
+i stavili smo transition da izgleda kul
+
+sad cemo samo po jednu liniju funkcija da ne pisem za sve pojedinacno
+
+transform: scale(2); - ovo uvecava neki tag za 2 puta
+
+
+transform: translateX(200px); - ovo pomera u levo neki tag
+
+moze i translateY i ako hocemo u suprotnu stranu samo dodajemo - na broj
+
+
+transform:skew();
+
+
+cursor: pointer; - ovo je funkcija da npr mozemo da je stavimo kad 
+imamo hover na neki button i onda ce kursor da se promeni ce da ima onaj click
+emoji
+
+
+
+flexboxxxxxx
+
+
+
+
+#kontinijer{
+
+
+
+background-color: #003049;
+width: 90%;
+height: 500px;
+margin: 0 auto;
+border: 5px solid black;
+
+display: flex;
+flex-direction: column-reverse;
+
+
+}
+
+
+#kontinijer div{
+
+width:200px ;
+height: 200px;
+
+}
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dizajnnn.css">
+</head>
+<body>
+    
+
+
+<section id="kontinijer">
+
+
+<div style="background-color: yellow;"></div>
+<div style="background-color: blue;"></div>
+<div style="background-color: red;"></div>
+<div style="background-color: green;"></div>
+<div style="background-color: rgb(255, 166, 0);"></div>
+
+</section>
+
+
+
+
+</body>
+</html>
+
+
+
+znaci ovako 
+imamo jedan section i on je kao neka povrsina
+i unutra imamo 5 diva sto su zapravo neki kvadratici
+
+i sad imamo stavke za njih kao boje itd itd
+
+
+display: flex;
+flex-direction: row;
+ 
+
+al ova 2 su bitna
+prvo smo stavili display flex 
+to je kao ono pre display pa moze block, inline il inline-block
+
+e to je flex isto 
+kad dodamo flex u display
+mi dajemo mogucnost elementima da ih posle kontrolisemo kako hocemo
+npr 
+da im govorimo u koj red ce pa ovo ono itd..
+
+a ovo flex-direction row je zapravo deafault i bez te linije isto ce izlgedati
+
+a to je zapravo da ce da ih stavi u jednu liniju da budu svi 
+onda imamo
+
+flex-direction: reverse;
+
+to ce isto da ih napravi u jednoj liniji ali sa druge strane obrce ih i stavlja ih 
+na kraj desne strane weba
+
+i onda imamo
+
+flex-direction: column;
+stavlja ih u jednoj koloni znaci jedna ispod drugog
+
+a isto mozemo i 
+
+flex-direction: column-reverse;
+
+i stavlja ih na donji deo sajta
+
+sad radimo nesto sto se zove justify-content
+
+npr
+
+ako u kod stavimo 
+
+justify-content:flex-start;
+
+svi elementi ce biti na levoj strani 
+i to je po deafault-u
+
+e sad
+
+ako turimo
+
+justify-content:flex-end;
+
+onda se stavlja na desnu stranu weba
+
+
+imamo i 
+
+justify-content:center;
+
+to stavlja na centar
+
+
+onda imamo 
+
+justify-content:space-between;
+
+kao razdvaja elemente po celom divu ili vrsti diva sta vec(section...)
+
+i skroz levi i skroz desni box ce da pipa kraj tog diva
+
+i onda imamo 
+
+justify-content:space-around;
+
+
+i to je slicno kao space between
+
+samo sto ovde je razmak jednak i ne dodiruje kraj diva tjst kontejnera
+
+i imamo i 
+
+space-evenly
+to je slicno 
+
+
+i sad moze i da se kombinuje
+
+
+flex-direction: column;
+justify-content: space-evenly;
+
+znaci stavimo da idu jedno ispod drugog
+i damo im razmak
+
+sledece je flex-wrap
+
+to npr kad imamo kontejner i npr imamo elemente koji su jedno ispod drugog
+i sad ti elementi su veliki za to i ne mogu da stanu
+
+ako koristimo 
+flex-wrap
+
+onda ce automatski da rasporedi divove ili boxeve kako vec 
+
+imamo 
+
+flex-wrap:wrap;
+flex-wrap:nowrap;
+flex-wrap:wrap-reverse;
+
+
+nova funkcija
+
+align-items
+
+
+#kontinijer{
+
+
+
+background-color: #003049;
+width: 90%;
+height: 600px;
+margin: 0 auto;
+border: 5px solid black;
+
+display: flex;
+justify-content: center;
+
+
+align-items: flex-end;
+}
+
+
+#kontinijer div{
+
+width:200px ;
+height: 200px;
+
+}
+
+
+
+
+evo ga css i stavili neke stavke to je sve ok
+
+
+i onda imamo ovo align-items:center;
+
+to znaci da nam po y osi stavlja na centru nekog diva te elemente
+
+moze da bude
+
+
+
+
+align-items: flex-end;
+align-items: flex-start;
+align-items: center;
+
+
+
+imamo i 
+align-items:baseline;
+
+ona nam centrira nesto na osnovu teksta
+
+
+onda sad 
+
+align-self
+
+to se dodaje za samo neki poseban, odredjeni element u divu
+
+
+#kontinijer div:nth-of-type(2){
+
+align-self: center;
+
+
+}
+npr
+
+moze isto i flex end i start isto kao za align items
+
+
+
+---
+
+
+flex-basis: 300px;
+
+
+
+
+
+#kontinijer div:nth-of-type(2){
+
+align-self: center;
+flex-grow: 1;
+
+}
+
+ee sad ovo je flex-grow
+
+to radi ako imamo neki div i tu neke boxeve
+i ako postoji prazan prostor u tom boxu taj elemenat koj smo mu mi rekli ce 
+da ga zauzme i bice zauzet prostor 
+
+
+takodje mozemo i ovo da stavimo
+
+max-width:200px;
+min-width:10px;
+
+mozemo max i min sirinu i visinu da stavljamo
+
+
+#kontinijer div:nth-of-type(1){
+
+align-self: center;
+flex-shrink: 4;
+
+}
+ovo znaci kad ako skupimo prozor da ce da nestane posle nekog vremena
+
+ova brojka zavisi koliko ce brzo da nestane kad krenemo da suzavamo prozor
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

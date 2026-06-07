@@ -1,0 +1,72 @@
+.krug{
+
+background-color: brown;
+border: 5px solid black;
+border-radius: 50%;
+
+height: 150px;
+width: 150px;
+
+transition: 0.5s;
+}
+
+
+
+
+.krug:hover{
+
+
+background-color: chocolate;
+border-radius: 45%;
+
+
+}
+
+.krug:active{
+
+background-color: burlywood;
+border-radius: 30%;
+
+}
+
+
+.krug2{
+
+background-color: brown;
+border: 5px solid black;
+border-radius: 50%;
+
+height: 150px;
+width: 150px;
+
+transition: 1s;
+
+
+}
+
+
+
+
+.krug2:active{
+
+
+margin-left: 100px;
+
+
+}
+
+body{
+
+margin: 100px;
+
+
+}
+
+
+
+
+
+
+
+
+

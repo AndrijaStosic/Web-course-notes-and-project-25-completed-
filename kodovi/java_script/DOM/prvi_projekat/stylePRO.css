@@ -1,0 +1,99 @@
+body {
+    background-image: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+    background-attachment: fixed;
+    margin: 0;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #00ffaa;
+    font-family: Nunito;
+    font-size: 50px;
+    margin: 0;
+}
+
+
+#border_zaScore {
+    border: 5px solid rgb(123, 240, 220);
+    padding: 15px;
+    border-radius: 20px;
+    color: #00ffaa;
+    font-family: Oswald;
+    text-align: center;
+    background-color: rgba(194, 203, 218, 0.2);
+}
+
+#scoreJS {
+    font-size: 45px;
+}
+
+
+section {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+
+#brojac {
+    color: white;
+    font-family: Nunito;
+    font-size: 25px;
+    text-align: center;
+}
+
+
+#linija {
+    height: 500px;
+    border: none;
+    border-left: 2px solid rgba(255,255,255,0.3);
+    margin: 0 40px;
+}
+
+
+main {
+    border: 5px solid rgb(148, 173, 156);
+    border-radius: 30px;
+    padding: 30px;
+}
+
+
+#pitanje {
+    color: #00ffea;
+    text-align: center;
+}
+
+
+#odgovori {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.border {
+    border: 3px solid rgb(115, 192, 236);
+    border-radius: 25px;
+    background-color: rgb(166, 182, 196);
+    width: 250px;
+    height: 80px;
+    margin: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.border:hover {
+    background-color: rgb(125, 154, 180);
+    transform: scale(1.05);
+}
+
+.border:active {
+    background-color: rgb(134, 204, 216);
+}

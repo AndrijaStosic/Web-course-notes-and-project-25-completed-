@@ -1,0 +1,69 @@
+body{
+
+background: linear-gradient(rgb(236, 242, 53),rgb(240, 194, 29),rgb(242, 165, 48)); 
+background-attachment: fixed;
+background-repeat: no-repeat;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+#box {
+    position: relative;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    border: 5px solid white;
+    border-radius: 15px;
+
+    width: 800px;
+    height: 600px;
+
+}
+#score{
+position: absolute;
+top: 20px;
+right: 20px;
+width: 200px;
+display: flex;
+justify-content: center;
+align-items: center;
+
+border: 2px solid black;
+border-radius: 30px;
+flex-wrap: wrap;
+
+gap: 10px;
+}
+
+.dugmici{
+
+border: 3px solid rgb(92, 68, 22);
+border-radius: 50px;
+font-size: 30px;
+background-color: orange;
+
+}
+.dugmici:hover{
+
+background-color: rgb(211, 193, 160);
+transform: scale(1.02);
+}
+
+.dugmici:active{
+
+background-color: rgb(206, 136, 5);
+transform: scale(1.05);
+}
+
+#stavke {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    display: flex;
+    gap: 30px;
+}
+

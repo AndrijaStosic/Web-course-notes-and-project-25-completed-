@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    background: linear-gradient(rgb(101, 159, 224),rgb(67, 121, 181),rgb(55, 91, 184),rgb(41, 57, 163));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#unosenje{
+    height: 35px;
+    width: 200px;
+    text-align: center;
+    font-size: 16px;
+}
+
+#dugme{
+    height: 40px;
+    width: 120px;
+    cursor: pointer;
+}
+
+#block{
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center;
+
+    gap: 15px; 
+    font-size: 19px;
+    background-color: white;
+    width: 700px;
+    height: 600px;
+
+    border-radius: 15px;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    margin: 5px;
+}
