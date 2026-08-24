@@ -1,0 +1,24 @@
+
+<%- include('head.ejs') %>
+ 
+<body>
+    
+<%- include('navbar.ejs') %>
+
+<h1>Welcome to <%= podaci.name %> reddit</h1>
+
+<h2><%= podaci.description %></h2>
+
+<h3>There are <%= podaci.subscribers %> people</h3>
+
+<% for(let post of podaci.posts){ %>
+<main>
+<h1><%= post.title %> - <%= post.author %></h1>
+<% if(post.img){ %>
+    <img src="<%= post.img %>" alt="">
+    <% } %>
+</main>
+<% } %>
+
+</body>
+</html>

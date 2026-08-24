@@ -1,0 +1,11 @@
+console.log("Pozz prvi print")
+setTimeout(function(){
+    console.log("Ja cu posle 3 sec da se printam")
+},3000)
+ 
+console.log("ja sam drugi print")
+
+
+ovo setTimeout je funkcija gde kada se izvrsava kod i dodje do tog dela js kaze da saceka 3 sec tjst 3000 nmp sta je i tek onda da se printa
+i to uradi ALI kod koji je iza toga nastavlja da se izvrsi
+

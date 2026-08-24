@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1>Lista producta ce biti ovde</h1>
+
+
+<!-- sad prikazujemo to preko for petlje -->
+
+
+<ul>
+
+<% for(let a of products){ %> 
+    <!-- ovo je sad znaci kad ja kliknem jednu od tih li taga
+     on je href znaci kad kliknem posalje me na neku stranicu
+     e ta stranica je /products/neki id
+     to neki id je id iz mongo databaze
+     a._id -->
+<li><a href="/products/<%= a._id %>"><%= a.ime %></a></li>    
+<!-- ovo a su zapravo podaci koji su poslati i to je dict i onda mora a.ime 
+ moze umesto toga i a.cena npr
+ jer imaju 3 key i value
+ ime cena kategorija -->
+<% } %>
+
+</ul>
+
+
+
+
+
+</body>
+</html>

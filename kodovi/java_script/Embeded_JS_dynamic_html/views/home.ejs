@@ -1,0 +1,20 @@
+<%- include('head.ejs') %>
+<body>
+
+<%- include('navbar.ejs') %>
+
+<div class="container mt-4">
+<h1>Tvoj random broj je <%= brojce %></h1>
+<% if(brojce % 2 === 0){ %>
+<h2>Paran broj</h2>
+<%} else{ %>
+<h2>Neparan</h2>
+<% } %>
+
+
+<h3><%= brojce%2===0 ? "deljiv je sa 2" : "nije deljiv sa 2" %></h3>
+</div>
+
+
+</body>
+</html>

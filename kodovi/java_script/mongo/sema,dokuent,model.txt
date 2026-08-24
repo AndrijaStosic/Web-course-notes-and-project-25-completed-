@@ -1,0 +1,34 @@
+1. Model — „upravljamo šta hoćemo sa bazom"
+
+Skoro. Samo što jedan model upravlja jednom kolekcijom, ne celom bazom. Film može isključivo films. Ako sutra dodaš korisnike, praviš novi model:
+
+
+const Korisnik = mongoose.model("Korisnik", schemaZAkorisnika); // → kolekcija "korisniks"
+Baza filmovi tada ima dve kolekcije i dva modela. Model = šef jedne kolekcije.
+
+2. Dokument — „neki podatak il skup njih"
+
+Jedan zapis, ne skup. Kad uradiš Film.find(), ne dobiješ jedan dokument sa deset filmova — dobiješ niz od deset dokumenata.
+
+I nije samo podatak. Dokument nosi i ponašanje — save(), promenicenu(). To je razlika između običnog JS objekta i dokumenta.
+
+Još jedna stvar: dokument ne mora biti u bazi. Ovo pravi dokument koji postoji samo u memoriji:
+
+
+const Spiderman = new Film({ ime: "Spider-Verse", godina: 2018, ocena: 10 });
+U bazu ode tek na Spiderman.save().
+
+3. Šema — „struktura baze"
+
+Struktura jednog dokumenta, ne baze. schemaZAfilm opisuje kako izgleda jedan film.
+
+I još bitnije: to je pravilo koje važi u Mongoose-u, ne u MongoDB. MongoDB nema pojma da tvoja šema postoji. Da otvoriš mongosh i ručno ubaciš ovo:
+
+
+db.films.insertOne({ nesto: "bilo sta", broj: 5 })
+MongoDB bi to mirno primio. Šema je disciplina koju ti sam nametneš kroz Mongoose, nije zid u bazi.
+
+Preformulisano
+Šema — kako izgleda jedan film
+Model — sve što možeš da uradiš sa kolekcijom films
+Dokument — jedan konkretan film, sa podacima i metodama
