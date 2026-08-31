@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Napravi nalog | Forum</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <div class="logo">F</div>
+
+    <h1>Napravi nalog</h1>
+    <p class="podnaslov">Treba ti samo ime i sifra.</p>
+
+    <!-- prikazuje se samo ako iz rute posaljes promenljivu "greska" -->
+    <% if (typeof greska !== "undefined" && greska) { %>
+        <div class="greska"><%= greska %></div>
+    <% } %>
+
+    <form action="/register" method="POST">
+
+        <div class="polje">
+            <label for="korisnicko_ime">Korisnicko ime</label>
+            <input type="text"
+                   id="korisnicko_ime"
+                   name="korisnicko_ime"
+                   placeholder="andrija"
+                   autocomplete="username"
+                   minlength="3"
+                   maxlength="20"
+                   required>
+        </div>
+
+        <div class="polje">
+            <label for="sifra">Sifra</label>
+            <input type="password"
+                   id="sifra"
+                   name="sifra"
+                   placeholder="••••••••"
+                   autocomplete="new-password"
+                   minlength="3"
+                   maxlength="20"
+                   required>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Napravi nalog</button>
+
+    </form>
+
+    <p class="nazad">Vec imas nalog? <a href="/login">Uloguj se</a></p>
+
+</div>
+
+</body>
+</html>

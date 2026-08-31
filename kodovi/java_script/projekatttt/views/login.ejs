@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uloguj se | Forum</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <div class="logo">F</div>
+
+    <h1>Uloguj se</h1>
+    <p class="podnaslov">Dobrodosao nazad.</p>
+
+    <!-- prikazuje se samo ako iz rute posaljes promenljivu "greska" -->
+    <% if (typeof greska !== "undefined" && greska) { %>
+        <div class="greska"><%= greska %></div>
+    <% } %>
+
+    <form action="/login" method="POST">
+
+        <div class="polje">
+            <label for="korisnicko_ime">Korisnicko ime</label>
+            <input type="text"
+                   id="korisnicko_ime"
+                   name="korisnicko_ime"
+                   placeholder="andrija"
+                   autocomplete="username"
+                   required>
+        </div>
+
+        <div class="polje">
+            <label for="sifra">Sifra</label>
+            <input type="password"
+                   id="sifra"
+                   name="sifra"
+                   placeholder="••••••••"
+                   autocomplete="current-password"
+                   required>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Uloguj se</button>
+
+    </form>
+
+    <p class="nazad">Nemas nalog? <a href="/register">Napravi ga</a></p>
+
+</div>
+
+</body>
+</html>

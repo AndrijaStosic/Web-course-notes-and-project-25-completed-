@@ -1,0 +1,406 @@
+/* ---------- boje i osnovne vrednosti ---------- */
+:root {
+  --bg:        #0e1013;
+  --card:      #171a20;
+  --card-soft: #1e222a;
+  --border:    #2a2f3a;
+  --text:      #e9ecf1;
+  --muted:     #949daf;
+  --accent:    #ff5b2e;
+  --accent-2:  #ff8a4c;
+  --danger:    #ff5f56;
+  --radius:    14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+
+  background:
+    radial-gradient(900px 500px at 50% -20%, #1c2029 0%, transparent 70%),
+    var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  line-height: 1.55;
+}
+
+/* ---------- kartica u sredini ---------- */
+.card {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+
+/* ---------- logo znacka ---------- */
+.logo {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border-radius: 16px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  letter-spacing: -0.4px;
+}
+
+.podnaslov {
+  margin: 0 0 30px;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+
+/* ---------- dugmad ---------- */
+.dugmad {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 13px 18px;
+
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover     { transform: translateY(-1px); }
+.btn:active    { transform: translateY(0); }
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+}
+.btn-primary:hover { filter: brightness(1.08); }
+
+.btn-secondary {
+  background: var(--card-soft);
+  border-color: var(--border);
+  color: var(--text);
+}
+.btn-secondary:hover { background: #262b35; }
+
+/* ---------- forme (za login.ejs i register.ejs) ---------- */
+.polje {
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.polje label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.polje input {
+  width: 100%;
+  padding: 12px 14px;
+
+  background: var(--card-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.polje input::placeholder { color: #616b7d; }
+
+.polje input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(255, 91, 46, 0.16);
+}
+
+/* ---------- poruka o gresci ---------- */
+.greska {
+  margin-bottom: 18px;
+  padding: 11px 14px;
+
+  background: rgba(255, 95, 86, 0.1);
+  border: 1px solid rgba(255, 95, 86, 0.3);
+  border-radius: 10px;
+  color: #ff9b95;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* ---------- link ispod forme ---------- */
+.nazad {
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.nazad a {
+  color: var(--accent-2);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nazad a:hover { text-decoration: underline; }
+
+/* ---------- uzi ekrani ---------- */
+@media (max-width: 420px) {
+  .card { padding: 32px 22px; }
+  h1    { font-size: 22px; }
+}
+
+/* ======================================================
+   STRANICE SA SADRZAJEM (feed) — body dobija class="stranica"
+   ====================================================== */
+
+body.stranica {
+  display: block;          /* ponistava centriranje sa login stranica */
+  padding: 0;
+}
+
+/* ---------- traka na vrhu ---------- */
+.traka {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  background: rgba(14, 16, 19, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.traka-unutra {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.marka {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.marka .logo {
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  border-radius: 9px;
+  font-size: 17px;
+}
+
+.btn-mali {
+  width: auto;
+  padding: 9px 16px;
+  font-size: 14px;
+}
+
+/* ---------- glavni deo ---------- */
+.sadrzaj {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+}
+
+.naslov-strane {
+  margin: 0 0 20px;
+  font-size: 22px;
+  letter-spacing: -0.3px;
+}
+
+/* ---------- lista postova ---------- */
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.post {
+  display: flex;
+  gap: 16px;
+  padding: 18px 20px;
+
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.15s ease, transform 0.12s ease;
+}
+
+.post:hover {
+  border-color: #373d4b;
+  transform: translateY(-1px);
+}
+
+/* ---------- kolona sa glasovima ---------- */
+.glasovi {
+  flex-shrink: 0;
+  width: 52px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  padding-top: 2px;
+}
+
+.glas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.glas .strelica { font-size: 14px; }
+
+.glas.gore { color: var(--accent); }
+.glas.dole { color: #6f7d95; }
+
+/* ---------- telo posta ---------- */
+.post-telo {
+  min-width: 0;          /* da dugacke reci ne razvuku karticu */
+  flex: 1;
+}
+
+.post-naslov {
+  margin: 0 0 7px;
+  font-size: 17.5px;
+  font-weight: 650;
+  line-height: 1.35;
+  letter-spacing: -0.2px;
+  overflow-wrap: anywhere;
+}
+
+.post-tekst {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14.5px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;   /* postuje prelome redova iz textarea */
+}
+
+/* ---------- kad nema nijednog posta ---------- */
+.prazno {
+  padding: 50px 24px;
+  text-align: center;
+
+  background: var(--card);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--muted);
+}
+
+.prazno p { margin: 0 0 18px; }
+
+/* ---------- uzi ekrani ---------- */
+@media (max-width: 480px) {
+  .sadrzaj { padding: 20px 14px 44px; }
+  .post    { padding: 15px 16px; gap: 12px; }
+  .glasovi { width: 42px; }
+}
+
+/* ======================================================
+   PANEL I FORME UNUTAR STRANICE SA TRAKOM
+   ====================================================== */
+
+/* kartica preko cele sirine .sadrzaj-a (za razliku od .card koja je uska) */
+.panel {
+  padding: 26px 24px;
+
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* textarea deli izgled sa input poljima */
+.polje textarea {
+  width: 100%;
+  min-height: 190px;
+  padding: 12px 14px;
+
+  background: var(--card-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+  resize: vertical;                 /* povlaci se samo po visini */
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.polje textarea::placeholder { color: #616b7d; }
+
+.polje textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(255, 91, 46, 0.16);
+}
+
+/* sitan tekst ispod polja */
+.pomoc {
+  margin: 6px 0 0;
+  color: #6f7889;
+  font-size: 12.5px;
+}
+
+/* red sa dugmadima na dnu forme */
+.akcije {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.akcije .btn {
+  width: auto;
+  padding: 12px 24px;
+}
+
+@media (max-width: 480px) {
+  .panel   { padding: 20px 16px; }
+  .akcije  { flex-direction: column; }
+  .akcije .btn { width: 100%; }
+}

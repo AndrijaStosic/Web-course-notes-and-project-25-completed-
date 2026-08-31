@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postovi | Forum</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<!-- class="stranica" ponistava centriranje koje koriste login/register -->
+<body class="stranica">
+
+<header class="traka">
+    <div class="traka-unutra">
+
+        <a href="/postovi" class="marka">
+            <span class="logo">F</span>
+            Forum
+        </a>
+
+        <!-- treba ti ruta GET /postovi/new da ovo dugme proradi -->
+        <a href="/postovi/new" class="btn btn-primary btn-mali">Nov post</a>
+
+    </div>
+</header>
+
+<main class="sadrzaj">
+
+    <h1 class="naslov-strane">Postovi</h1>
+
+    <% if (postovi.length === 0) { %>
+
+        <div class="prazno">
+            <p>Jos nema nijednog posta.</p>
+            <a href="/postovi/new" class="btn btn-primary btn-mali">Napisi prvi</a>
+        </div>
+
+    <% } else { %>
+
+        <div class="lista">
+
+            <% for (let post of postovi) { %>
+
+                <article class="post">
+
+                    <div class="glasovi">
+                        <span class="glas gore">
+                            <span class="strelica">&#9650;</span>
+                            <%= post.likes %>
+                        </span>
+                        <span class="glas dole">
+                            <span class="strelica">&#9660;</span>
+                            <%= post.disslikes %>
+                        </span>
+                    </div>
+
+                    <div class="post-telo">
+                        <h2 class="post-naslov"><%= post.naslov %></h2>
+                        <p class="post-tekst"><%= post.sadrzaj %></p>
+                    </div>
+
+                </article>
+
+            <% } %>
+
+        </div>
+
+    <% } %>
+
+</main>
+
+</body>
+</html>
