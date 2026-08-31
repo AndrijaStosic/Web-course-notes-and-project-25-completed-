@@ -23,14 +23,14 @@
 
     <h1 class="naslov-strane">Nov post</h1>
 
-    <!-- prikazuje se samo ako iz rute posaljes promenljivu "greska" -->
+    
     <% if (typeof greska !== "undefined" && greska) { %>
         <div class="greska"><%= greska %></div>
     <% } %>
 
     <div class="panel">
 
-        <!-- treba ti ruta POST /postovi da ovo proradi -->
+        
         <form action="/postovi/new" method="POST">
 
             <div class="polje">
